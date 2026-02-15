@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Justin | Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 20px; /* Nilagyan ng padding para hindi dikit sa edge sa mobile */
+            font-family: 'Montserrat', sans-serif;
+            background: #D3D3D3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .profile-card {
+            background: white;
+            width: 100%; /* Gagana sa kahit anong lapad */
+            max-width: 400px; /* Pero hindi lalampas ng 400px */
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            text-align: center;
+            border: 1px solid #eee;
+            box-sizing: border-box;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            max-width: 100%; /* Para hindi lumampas sa card kapag maliit ang phone */
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #1a1a1a;
+            margin: 0 auto 20px auto; /* Siniguradong center-aligned */
+            display: block;
+        }
+
+        h1 {
+            margin: 10px 0;
+            font-weight: 600;
+            color: #1a1a1a;
+            letter-spacing: 1px;
+            font-size: 24px; /* Default size */
+        }
+
+        .tag {
+            background: #1a1a1a;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .info-grid {
+            text-align: left;
+            margin: 20px 0;
+            font-size: 14px;
+            line-height: 1.8;
+            color: #444;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        .info-grid b { color: #000; }
+
+        .bio {
+            font-size: 14px;
+            color: #666;
+            font-style: italic;
+            margin-bottom: 25px;
+            text-align: justify; /* Para pantay ang edges ng text gaya ng professional bio */
+        }
+
+        .back-btn {
+            text-decoration: none;
+            color: #1a1a1a;
+            font-weight: 600;
+            font-size: 13px;
+            transition: 0.3s;
+            display: inline-block;
+            border-bottom: 2px solid #1a1a1a;
+            padding-bottom: 2px;
+        }
+
+        .back-btn:hover {
+            color: #555;
+            border-color: #555;
+        }
+
+        /* MEDIA QUERY: Para sa maliliit na screen ng phone */
+        @media (max-width: 400px) {
+            .profile-card {
+                padding: 20px;
+            }
+            .profile-img {
+                width: 140px;
+                height: 140px;
+            }
+            h1 {
+                font-size: 20px;
+            }
+            .bio {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <img src="justin.jpeg" alt="Justin" class="profile-img">
+        <div class="tag">The Youngest of the Family</div>
+        <h1>Justin Vallo</h1>
+        
+        <div class="bio">
+            "Justin is recognized as the youngest member of the Vallo family, characterized by his grounded nature and ambitious outlook. He balances his role as the youngest sibling with a strong sense of responsibility and a proactive dedication to his family’s well-being."
+        </div>
+
+        <div class="info-grid">
+            <div><b>Age:</b> 21 Years Old</div>
+            <div><b>Birthday:</b> June 25, 2004</div>
+            <div><b>Position:</b> Youngest among siblings</div>
+        </div>
+
+        <a href="index.html" class="back-btn">← Back to Gallery</a>
+    </div>
+
+</body>
+</html>

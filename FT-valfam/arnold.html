@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arnold | Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: 'Montserrat', sans-serif;
+            background: #D3D3D3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .profile-card {
+            background: white;
+            width: 100%;
+            max-width: 400px;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            text-align: center;
+            border: 1px solid #eee;
+            box-sizing: border-box;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            max-width: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #1a1a1a;
+            margin-bottom: 20px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        h1 {
+            margin: 10px 0;
+            font-weight: 600;
+            color: #1a1a1a;
+            letter-spacing: 1px;
+            font-size: 24px;
+        }
+
+        .tag {
+            background: #1a1a1a;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .info-grid {
+            text-align: left;
+            margin: 20px 0;
+            font-size: 14px;
+            line-height: 1.8;
+            color: #444;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        .info-grid b { color: #000; }
+
+        .bio {
+            font-size: 14px;
+            color: #666;
+            font-style: italic;
+            margin-bottom: 25px;
+            text-align: justify;
+            padding: 0 5px;
+            line-height: 1.6;
+        }
+
+        .back-btn {
+            text-decoration: none;
+            color: #1a1a1a;
+            font-weight: 600;
+            font-size: 13px;
+            transition: 0.3s;
+            display: inline-block;
+            border-bottom: 2px solid #1a1a1a;
+            padding-bottom: 2px;
+        }
+
+        .back-btn:hover {
+            color: #555;
+            border-color: #555;
+        }
+
+        /* --- MOBILE ADJUSTMENTS --- */
+        @media (max-width: 400px) {
+            .profile-card {
+                padding: 20px;
+            }
+            .profile-img {
+                width: 150px;
+                height: 150px;
+            }
+            h1 {
+                font-size: 20px;
+            }
+            .bio {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <img src="arnold.jpeg" alt="Arnold" class="profile-img">
+        <div class="tag">The Patriarch</div>
+        <h1>Arnold Vallo</h1>
+        
+        <div class="bio">
+            " Arnold serves as the primary provider and protector of the Vallo family. As the patriarch, he is distinguished by his strong work ethic, integrity, and the steadfast guidance he provides to his household. His leadership is marked by a quiet strength and a deep-seated commitment to ensuring the stability and future of his family. "
+        </div>
+
+        <div class="info-grid">
+            <div><b>Age:</b> 51 Years Old</div>
+            <div><b>Birthday:</b> October 6, 1974</div>
+            <div><b>Position:</b> Father / Patriarch</div>
+        </div>
+
+        <a href="index.html" class="back-btn">← Back to Gallery</a>
+    </div>
+
+</body>
+</html>
